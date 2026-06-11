@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Natural Waste Materials for Heavy Metal Removal — Diya Rajkumar</title>
+<meta name="description" content="An ISEF research project testing whether banana peels, orange peels, and eggshells can remove copper from contaminated water." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Animated water droplet background -->
+<div class="bg-canvas" aria-hidden="true">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+</div>
+
+<!-- Scroll progress bar -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- Navigation -->
+<nav class="nav" id="nav">
+  <a href="#hero" class="nav-logo">
+    <span class="logo-drop"></span>
+    <span>PureWaste</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#problem">Problem</a></li>
+    <li><a href="#hypothesis">Hypothesis</a></li>
+    <li><a href="#materials">Materials</a></li>
+    <li><a href="#procedure">Procedure</a></li>
+    <li><a href="#data">Data</a></li>
+    <li><a href="#impact">Impact</a></li>
+  </ul>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="hero">
+  <div class="hero-content">
+    <div class="hero-badge reveal">
+      <span class="pulse-dot"></span> ISEF Category · Environmental Engineering (ENEV)
+    </div>
+    <h1 class="hero-title">
+      <span class="line reveal">Turning <span class="grad">Waste</span></span>
+      <span class="line reveal">into <span class="grad-2">Clean Water</span></span>
+    </h1>
+    <p class="hero-sub reveal">
+      Can banana peels, orange peels, and eggshells pull toxic copper out of
+      contaminated water? A low-cost, eco-friendly answer to expensive filtration.
+    </p>
+    <div class="hero-cta reveal">
+      <a href="#problem" class="btn btn-primary">Explore the Research</a>
+      <a href="#data" class="btn btn-ghost">See the Data</a>
+    </div>
+    <div class="hero-meta reveal">
+      <div><strong>Diya Rajkumar</strong><span>Researcher</span></div>
+      <div class="div-line"></div>
+      <div><strong>Charter School of Wilmington</strong><span>Dept. of Science</span></div>
+      <div class="div-line"></div>
+      <div><strong>2026</strong><span>Mr. Wesley Mills</span></div>
+    </div>
+  </div>
+  <div class="scroll-hint reveal">
+    <span>Scroll</span>
+    <div class="mouse"><div class="wheel"></div></div>
+  </div>
+</header>
+
+<!-- STATS STRIP -->
+<section class="stats">
+  <div class="stat reveal">
+    <div class="stat-num" data-target="3">0</div>
+    <div class="stat-label">Natural waste materials tested</div>
+  </div>
+  <div class="stat reveal">
+    <div class="stat-num" data-target="4" data-suffix=" g">0</div>
+    <div class="stat-label">Copper sulfate per solution</div>
+  </div>
+  <div class="stat reveal">
+    <div class="stat-num" data-target="24" data-suffix=" hr">0</div>
+    <div class="stat-label">Adsorption time per trial</div>
+  </div>
+  <div class="stat reveal">
+    <div class="stat-num" data-target="3" data-suffix="×">0</div>
+    <div class="stat-label">Repeated trials for accuracy</div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="section" id="problem">
+  <div class="section-head reveal">
+    <span class="kicker">The Problem</span>
+    <h2>Heavy metals don't break down.</h2>
+  </div>
+  <div class="problem-grid">
+    <div class="problem-text reveal">
+      <p>
+        Copper contamination from <strong>industry, mining, dumping, and old pipelines</strong>
+        seeps into water sources. Because heavy metals are
+        <strong>non-biodegradable</strong>, they linger in the environment for years
+        without breaking down (Briffa et al., 2020).
+      </p>
+      <p>
+        For communities where clean water is hard to reach or expensive to treat,
+        commercial filtration systems simply aren't an option. This project asks
+        whether everyday food waste could fill that gap.
+      </p>
+      <blockquote class="research-q">
+        “Can natural waste materials like banana peels, orange peels, and eggshells
+        remove heavy metals like copper from water — and if so, which works best?”
+      </blockquote>
+    </div>
+    <div class="problem-cards">
+      <div class="mini-card reveal">
+        <div class="mc-icon">♻️</div>
+        <h3>Adsorption</h3>
+        <p>Dissolved metal ions attract and stick to the surface of an absorbent material.</p>
+      </div>
+      <div class="mini-card reveal">
+        <div class="mc-icon">🧪</div>
+        <h3>Functional Groups</h3>
+        <p>−OH, −COOH, −NH₂, and −SH sites bind metal ions (Rahdar et al., 2025).</p>
+      </div>
+      <div class="mini-card reveal">
+        <div class="mc-icon">🥚</div>
+        <h3>Calcium Carbonate</h3>
+        <p>Eggshells are rich in CaCO₃, which may trap copper ions (Iftikhar et al., 2024).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HYPOTHESIS -->
+<section class="section section-dark" id="hypothesis">
+  <div class="section-head reveal">
+    <span class="kicker">Hypothesis &amp; Variables</span>
+    <h2>The prediction.</h2>
+  </div>
+  <div class="hypo-card reveal">
+    <div class="hypo-quote">
+      <span class="q-mark">“</span>
+      If banana peels, orange peels, and eggshells are added to copper-contaminated
+      water, then <span class="hl">eggshells will remove the most copper</span>, because
+      they contain high amounts of calcium carbonate, which can bind to and trap
+      metal ions more effectively.
+    </div>
+  </div>
+  <div class="var-grid">
+    <div class="var-box reveal">
+      <span class="var-tag">Independent</span>
+      <p>Type of natural waste material — banana peel, orange peel, eggshell.</p>
+    </div>
+    <div class="var-box reveal">
+      <span class="var-tag">Dependent</span>
+      <p>Amount of copper removed from the water, measured in parts per million (ppm).</p>
+    </div>
+    <div class="var-box reveal">
+      <span class="var-tag">Control</span>
+      <p>A container of copper solution with no waste material added — the baseline.</p>
+    </div>
+    <div class="var-box reveal">
+      <span class="var-tag">Constants</span>
+      <p>Starting copper concentration, material mass, soak time, temperature, and water volume.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MATERIALS / CONTENDERS -->
+<section class="section" id="materials">
+  <div class="section-head reveal">
+    <span class="kicker">The Contenders</span>
+    <h2>Three everyday materials.</h2>
+  </div>
+  <div class="contenders">
+    <article class="contender reveal" style="--accent:#f5c542;">
+      <div class="contender-emoji">🍌</div>
+      <h3>Banana Peel</h3>
+      <p>Surface chemical groups proven to grab dyes and pollutants from water (Akter et al., 2021).</p>
+      <ul>
+        <li>Hydroxyl &amp; carboxyl sites</li>
+        <li>Abundant food waste</li>
+        <li>10 g per sample</li>
+      </ul>
+    </article>
+    <article class="contender reveal" style="--accent:#ff8a3d;">
+      <div class="contender-emoji">🍊</div>
+      <h3>Orange Peel</h3>
+      <p>Porous structure and reactive natural substances that interact with metal ions.</p>
+      <ul>
+        <li>Pectin-rich surface</li>
+        <li>High surface area</li>
+        <li>10 g per sample</li>
+      </ul>
+    </article>
+    <article class="contender reveal featured" style="--accent:#7ee0c0;">
+      <div class="contender-flag">Hypothesized Winner</div>
+      <div class="contender-emoji">🥚</div>
+      <h3>Eggshell</h3>
+      <p>Loaded with calcium carbonate, predicted to bind and trap copper most effectively.</p>
+      <ul>
+        <li>~95% calcium carbonate</li>
+        <li>Strong ion-trapping</li>
+        <li>10 g crushed per sample</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- PROCEDURE TIMELINE -->
+<section class="section section-dark" id="procedure">
+  <div class="section-head reveal">
+    <span class="kicker">Method</span>
+    <h2>How the experiment runs.</h2>
+  </div>
+  <div class="timeline">
+    <div class="t-item reveal">
+      <div class="t-dot"></div>
+      <div class="t-content">
+        <span class="t-step">Step 01</span>
+        <h3>Prepare the copper solution</h3>
+        <p>Dissolve 4 g of copper sulfate into 400 mL of distilled water to create a uniform contaminated solution.</p>
+      </div>
+    </div>
+    <div class="t-item reveal">
+      <div class="t-dot"></div>
+      <div class="t-content">
+        <span class="t-step">Step 02</span>
+        <h3>Measure the baseline</h3>
+        <p>Record the starting copper concentration (ppm) with a copper test kit before adding anything.</p>
+      </div>
+    </div>
+    <div class="t-item reveal">
+      <div class="t-dot"></div>
+      <div class="t-content">
+        <span class="t-step">Step 03</span>
+        <h3>Split &amp; treat</h3>
+        <p>Divide into 4 containers of ~100 mL. Add 10 g of banana peel, orange peel, or crushed eggshell — leave one as the control.</p>
+      </div>
+    </div>
+    <div class="t-item reveal">
+      <div class="t-dot"></div>
+      <div class="t-content">
+        <span class="t-step">Step 04</span>
+        <h3>Let it adsorb</h3>
+        <p>Allow each mixture to sit for 24 hours so the materials can pull copper from the solution.</p>
+      </div>
+    </div>
+    <div class="t-item reveal">
+      <div class="t-dot"></div>
+      <div class="t-content">
+        <span class="t-step">Step 05</span>
+        <h3>Filter &amp; re-measure</h3>
+        <p>Filter out the particles, then measure the remaining copper in each sample and calculate the change.</p>
+      </div>
+    </div>
+    <div class="t-item reveal">
+      <div class="t-dot"></div>
+      <div class="t-content">
+        <span class="t-step">Step 06</span>
+        <h3>Test over time</h3>
+        <p>Repeat at 10 min, 30 min, 1 hr, and 24 hr — across 3 trials — to track long-term efficiency.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DATA -->
+<section class="section" id="data">
+  <div class="section-head reveal">
+    <span class="kicker">Data &amp; Analysis</span>
+    <h2>Measuring what works.</h2>
+  </div>
+
+  <div class="data-grid">
+    <div class="chart-card reveal">
+      <h3>Copper Removed by Material</h3>
+      <p class="chart-note">Illustrative — bars fill with real % once trials are complete.</p>
+      <div class="bar-chart">
+        <div class="bar-row">
+          <span class="bar-label">🍌 Banana</span>
+          <div class="bar-track"><div class="bar-fill" data-fill="62" style="--c:#f5c542;"></div></div>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">🍊 Orange</span>
+          <div class="bar-track"><div class="bar-fill" data-fill="55" style="--c:#ff8a3d;"></div></div>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">🥚 Eggshell</span>
+          <div class="bar-track"><div class="bar-fill" data-fill="78" style="--c:#7ee0c0;"></div></div>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">⚪ Control</span>
+          <div class="bar-track"><div class="bar-fill" data-fill="6" style="--c:#9fb3c8;"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="formula-stack">
+      <div class="formula-card reveal">
+        <span class="f-tag">% Copper Removed</span>
+        <div class="formula">(C<sub>i</sub> − C<sub>f</sub>) / C<sub>i</sub> × 100</div>
+        <p>Initial vs. final concentration, for a consistent comparison across all materials.</p>
+      </div>
+      <div class="formula-card reveal">
+        <span class="f-tag">Mean</span>
+        <div class="formula">x̄ = (x₁ + x₂ + x₃) / n</div>
+        <p>Average across three trials gives a more reliable measure of effectiveness.</p>
+      </div>
+      <div class="formula-card reveal">
+        <span class="f-tag">Range</span>
+        <div class="formula">R = x<sub>max</sub> − x<sub>min</sub></div>
+        <p>A smaller range means more consistent, trustworthy results.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section class="section section-impact" id="impact">
+  <div class="impact-inner">
+    <div class="section-head reveal">
+      <span class="kicker">Why It Matters</span>
+      <h2>A cheaper path to clean water.</h2>
+    </div>
+    <p class="impact-lead reveal">
+      If food waste can strip copper from water, it becomes a
+      <strong>low-cost, eco-friendly alternative</strong> to expensive filtration —
+      reusing materials that would otherwise be thrown away, and helping communities
+      that need clean water most.
+    </p>
+    <div class="impact-tags reveal">
+      <span>Low-cost</span>
+      <span>Eco-friendly</span>
+      <span>Waste-reducing</span>
+      <span>Accessible</span>
+      <span>Scalable</span>
+    </div>
+  </div>
+</section>
+
+<!-- REFERENCES -->
+<section class="section" id="references">
+  <div class="section-head reveal">
+    <span class="kicker">Sources</span>
+    <h2>References</h2>
+  </div>
+  <ol class="refs reveal">
+    <li>Akter, M., Rahman, F. B. A., Abedin, M. Z., &amp; Kabir, S. M. F. (2021). Adsorption Characteristics of Banana Peel in the Removal of Dyes from Textile Effluent. <em>Textiles, 1</em>(2), 361–375.</li>
+    <li>Bishnoi, S., Sharma, S., &amp; Agrawal, H. (2023). Exploration of the Potential Application of Banana Peel for Its Effective Valorization: A Review. <em>Indian Journal of Microbiology, 63</em>(4), 398–409.</li>
+    <li>Briffa, J., Sinagra, E., &amp; Blundell, R. (2020). Heavy Metal Pollution in the Environment and Their Toxicological Effects on Humans. <em>Heliyon, 6</em>(9).</li>
+    <li>Iftikhar, L., Ahmad, I., Saleem, M., Rasheed, A., &amp; Waseem, A. (2024). Exploring the chemistry of waste eggshells and its diverse applications. <em>Waste Management, 189</em>, 348–363.</li>
+    <li>Rahdar, S., Dehghan, A., Davoudi, M., &amp; Shams, M. (2025). Functionalized graphene oxide for Cr (VI) removal. <em>Results in Engineering, 28</em>, 107385.</li>
+  </ol>
+</section>
+
+<footer class="footer">
+  <div class="footer-drop"></div>
+  <p><strong>The Effect of Natural Waste Materials on the Removal Efficiency of Heavy Metals from Contaminated Water</strong></p>
+  <p class="footer-sub">Diya Rajkumar · Charter School of Wilmington · ISEF 2026 · ENEV</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
